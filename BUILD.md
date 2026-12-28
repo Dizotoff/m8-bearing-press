@@ -35,13 +35,8 @@ Cut one **~300 mm** piece for hubs and bottom brackets, and one **~150 mm** piec
 
 ### 2. Assemble the press
 
-```
-Knob → Washer → Drift/Spacer → [Hub] → Drift/Spacer → Washer → Nut
- ↑___________________________ M8 rod _______________________________↑
-```
+Thread the knob onto one end of a rod, slide on both washers, and thread the nut onto the
+other end. Store the press like this. Move the knob and nut to the other rod when the job
+needs a different length.
 
-1. Thread the knob onto one end of the rod and slide on a washer.
-2. Slide on the drift or spacer for the far side, then push the rod through the hub or frame.
-3. On the near side, add the second drift or spacer, a washer, and the nut.
-4. Check that each drift sits square on its bearing.
-5. Hold the knob and turn the nut with the spanner until the bearing seats.
+To use the press, see [README.md](./README.md#press-a-bearing-in).

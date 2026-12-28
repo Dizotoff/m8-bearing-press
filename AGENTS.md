@@ -16,7 +16,7 @@ Every job uses one of three setups. Identify which one the user needs before des
 
 | Job                               | Part A (push side)                                                     | Part B (support side)                                                                       |
 | --------------------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| **Press in** a bearing or bushing | **Drift**, see [Press-in drift](#press-in-drift)                       | Washer or drift supporting the workpiece                                                    |
+| **Press in** a bearing or bushing | **Drift**, see [Press-in drift](#press-in-drift)                       | Drift for the bearing on that side, or a flat part wider than the bore (bushings)           |
 | **Press out** a bushing/bearing   | **Pusher**: pilot step that enters the bore and pushes the part's wall | **Receiver cup**: tube whose bore is larger than the part's OD so the part can exit into it |
 | **Seat** on an axle or shaft      | Over-axle adapter (see `over-axle-adapters/`)                          | Drift or washer                                                                             |
 
@@ -74,8 +74,8 @@ Same design as the drifts in `bearing-drifts/`:
   and parts that slide over an axle.
 - Walls (step radius − bore radius) should be ≥ 2 mm. A press-in drift's centring pilot
   carries no load and can go down to 1.5 mm. The script warns below 1 mm.
-- Print settings for pushers and cups: PETG, **100% infill**, 4 perimeters, 0.2 mm layers.
-  Press-in drifts use the README settings (50% infill).
+- Print settings are in [README.md](./README.md#print-a-missing-part). Pushers and cups
+  need **100% infill**.
 
 ## Generate the file
 
@@ -90,12 +90,12 @@ python3 tools/make_drift.py --step <D>:<H> [--step <D>:<H> ...] [--bore <mm>] \
 - Save parts in `custom/` (the script creates the folder). Name files by what they fit,
   e.g. `du-bushing-pusher.obj`, `receiver-17x26x25.obj`.
 - If the part is generally useful and the user has confirmed it fits a real part, list it
-  under "Custom parts" in README.md.
+  under "Which part do I need?" in README.md.
 
-## Safety notes to pass on to the user
+## Walk the user through the job
 
-- Keep the press square. Check that the cup is centred on the housing face before tightening.
-- Do not clamp suspension parts by the air can or damper body.
-- If the nut gets very hard to turn, stop.
-- A new bushing should need real force to press in. If it slides in easily, the housing
-  is worn and needs professional repair.
+Point them to the step-by-step sections in README.md:
+[Press a bearing in](./README.md#press-a-bearing-in),
+[Press a part out](./README.md#press-a-part-out) and [Safety](./README.md#safety).
+For bushings, also tell them: a new bushing should need real force to press in. If it
+slides in easily, the housing is worn and needs professional repair.
